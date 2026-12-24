@@ -1,0 +1,7 @@
+*.zlib
+*.rpf
+*.log
+*.zip
+__pycache__/
+mods-stage/
+VISE-*/
